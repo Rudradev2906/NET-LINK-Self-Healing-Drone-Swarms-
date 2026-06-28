@@ -1,0 +1,12 @@
+{
+  "total_episodes": 3032,
+  "total_steps": 1500405,
+  "training_time_hours": 0.550149809718132,
+  "final_stats": {
+    "avg_reward": 15556.11197883475,
+    "max_reward": 25206.330078125,
+    "min_reward": 828.0844116210938,
+    "avg_chain_steps": 184.49,
+    "avg_episode_length": 500.0,
+    "success_rate": 0.25,
+    "avg_min_battery": 

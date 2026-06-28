@@ -1,0 +1,13 @@
+{
+  "algorithm": "MAPPO",
+  "total_episodes": 3031,
+  "total_steps": 1500346,
+  "training_time_hours": 5.497854964600669,
+  "final_stats": {
+    "avg_reward": 21393.140768608573,
+    "max_reward": 25998.267578125,
+    "min_reward": 1682.6025390625,
+    "avg_chain_steps": 266.91,
+    "avg_episode_length": 500.0,
+    "success_rate": 0.45,
+    "avg_min_battery": 
